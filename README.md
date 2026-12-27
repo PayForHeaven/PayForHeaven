@@ -1,97 +1,169 @@
 <div align="center">
 
-<img src="./assets/black-dragons.webp" alt="Emblème Black Dragons" width="145">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8B0000&height=220&section=header&text=PayForHeaven&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=BLACK%20DRAGONS%20DEVELOPMENT&descAlignY=58&descSize=18" width="100%"/>
 
-# PAYFORHEAVEN
+<img src="./assets/black-dragons.webp" width="125" alt="Emblème officiel Black Dragons"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=DC143C&center=true&vCenter=true&width=700&lines=Développeur+indépendant;Administration+système+%26+réseau;Créateur+de+projets+communautaires;Apprendre.+Construire.+Évoluer." />
+
+![Visiteurs](https://komarev.com/ghpvc/?username=PayForHeaven&color=8B0000&style=for-the-badge&label=VISITEURS)
+
+</div>
+
+## 🐉 Qui suis-je ?
+
+Bienvenue sur mon espace GitHub !
+
+Je suis **PayForHeaven**, également connu sous le pseudonyme de **Haytham Skywalker**, passionné d'informatique, de développement et d'administration système.
+
+Responsable de **Black Dragons**, je développe différents projets destinés aux communautés de joueurs, allant de la création de ressources personnalisées à la mise en place d'infrastructures d'hébergement.
+
+Mon approche repose principalement sur l'expérimentation, l'apprentissage continu et la volonté de comprendre le fonctionnement des technologies que j'utilise.
+
+Je ne prétends pas tout maîtriser. Chaque projet représente une occasion d'apprendre, de progresser et de concrétiser de nouvelles idées.
+
+> L'informatique ne se résume pas à utiliser des outils, mais à comprendre comment ils fonctionnent pour pouvoir construire les siens.
+
+## ⚙️ Mon environnement technique
+
+<div align="center">
+
+### Développement et programmation
+
+<img src="https://skillicons.dev/icons?i=lua,python,js,html,css,bash&theme=dark"/>
+
+### Systèmes d'exploitation
+
+<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,debian&theme=dark"/>
+
+### Infrastructure et bases de données
+
+<img src="https://skillicons.dev/icons?i=docker,mysql,nginx&theme=dark"/>
+
+### Outils de développement
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+
+</div>
+
+## 🛠️ Domaines d'activité
+
+| Domaine | Technologies et activités |
+|---|---|
+| Développement | Lua, Python, JavaScript, HTML, CSS |
+| Administration système | Windows, Linux, Ubuntu, Debian |
+| Réseau | TCP/IP, SSH, DNS, NAT, redirection de ports |
+| Virtualisation et conteneurs | Docker |
+| Hébergement | Pterodactyl Panel et Wings |
+| Bases de données | MariaDB, MySQL |
+| Développement communautaire | Discord, FiveM, Minecraft |
+| Automatisation | Python, Bash |
+
+## 🚀 Mes projets publics
+
+### PayForRadio
+
+![FiveM](https://img.shields.io/badge/FiveM-222222?style=flat-square)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua)
+![RageUI](https://img.shields.io/badge/RageUI-8B0000?style=flat-square)
+
+Système de communication radio immersif destiné aux serveurs FiveM, proposant une interface RageUI, des fréquences décimales, une liste des membres connectés et des animations personnalisables.
+
+[Consulter le projet](https://github.com/PayForHeaven/PayForRadio)
+
+### PayForHUD
+
+![FiveM](https://img.shields.io/badge/FiveM-222222?style=flat-square)
+![ESX](https://img.shields.io/badge/ESX_Legacy-8B0000?style=flat-square)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua)
+
+Interface utilisateur minimaliste destinée aux serveurs FiveM sous ESX Legacy, intégrant les informations financières, professionnelles et vitales du personnage, avec une attention particulière portée aux écrans ultrawide.
+
+[Consulter le projet](https://github.com/PayForHeaven/PayForHUD)
+
+### Développements récents
+
+| Projet | Description |
+|---|---|
+| **PayForContextMenu** | Menu contextuel FiveM, interactions, administration et manipulation d'entités via Gizmo. |
+| **PayForPeds** | Ressource de centralisation et de streaming de personnages personnalisés. |
+| **Peugeot 106 — FiveM Edition** | Adaptation d'un véhicule pour une intégration Add-on dans FiveM. |
+| **PayForControl** | Tableau de bord auto-hébergé de supervision Linux et d'administration Pterodactyl, avec un client pour iPad sous iOS 9. |
+
+[Voir l'ensemble de mes dépôts](https://github.com/PayForHeaven?tab=repositories)
+
+## 🔬 Projets et expérimentations
+
+En parallèle de mes ressources publiques, je travaille sur différents projets personnels et communautaires.
+
+- Développement de ressources personnalisées pour FiveM.
+- Création de bots Discord en Python.
+- Administration de serveurs Minecraft.
+- Déploiement d'infrastructures sous Linux.
+- Gestion de services conteneurisés avec Docker.
+- Automatisation des tâches d'administration.
+- Personnalisation d'interfaces utilisateur.
+- Exploration des technologies liées à l'intelligence artificielle.
+
+Certains projets sont encore expérimentaux et ne sont pas nécessairement destinés à une publication immédiate.
+
+## 📊 Statistiques GitHub
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=PayForHeaven&show_icons=true&locale=fr&theme=dark&hide_border=true&bg_color=0d1117&title_color=DC143C&icon_color=DC143C&text_color=ffffff"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PayForHeaven&locale=fr&layout=compact&hide_border=true&bg_color=0d1117&title_color=DC143C&text_color=ffffff"/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=PayForHeaven&locale=fr&theme=dark&hide_border=true&background=0D1117&ring=DC143C&fire=DC143C&currStreakLabel=DC143C"/>
+
+</div>
+
+## 📈 Activité de développement
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PayForHeaven&bg_color=0d1117&color=ffffff&line=DC143C&point=ffffff&area=true&hide_border=true&custom_title=Activité%20de%20développement"/>
+
+</div>
+
+## 🐉 Black Dragons Development
+
+**Black Dragons Development** représente la branche technique et créative de Black Dragons.
+
+Cette initiative rassemble mes différents projets de développement, d'administration système et de création d'outils communautaires.
+
+L'objectif n'est pas de réinventer systématiquement ce qui existe déjà, mais de concevoir des solutions adaptées à nos besoins, à notre vision et à notre manière de jouer.
+
+### Notre philosophie
+
+- Privilégier la simplicité à la complexité inutile.
+- Concevoir des outils pratiques et personnalisables.
+- Apprendre de chaque erreur et de chaque projet.
+- Préserver l'immersion et l'expérience utilisateur.
+- Partager nos créations lorsque cela est possible.
+
+<div align="center">
+
+### APPRENDRE. CONSTRUIRE. ÉVOLUER.
 
 **BLACK DRAGONS DEVELOPMENT**
 
-Développement logiciel · Infrastructure auto-hébergée · Gaming
-
-[![GitHub](https://img.shields.io/badge/GitHub-PayForHeaven-171717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PayForHeaven)
-[![Repositories](https://img.shields.io/badge/Projets-GitHub-8B0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PayForHeaven?tab=repositories)
+*Conçu pour les joueurs. Pensé pour les communautés.*
 
 </div>
 
----
-
-## À propos
-
-Je suis **PayForHeaven**, passionné de développement, d’administration système et de création d’expériences multijoueurs. Je dirige la communauté **Black Dragons** et développe progressivement son écosystème logiciel, des ressources de jeu aux outils d'administration de serveurs.
-
-Mon objectif : concevoir des solutions utiles, personnalisables et maîtrisées, avec une préférence pour l'auto-hébergement, l'autonomie et la simplicité d'utilisation.
-
-## Projets
-
-### PayFor Suite — FiveM
-
-| Projet | Description |
-| :--- | :--- |
-| **PayForContextMenu** | Menu contextuel pour FiveM, interactions, administration et manipulation d'entités. |
-| **PayForRadio** | Système radio avec gestion des fréquences et des membres connectés. |
-| **PayForHUD** | Interface en jeu personnalisée, pensée notamment pour les écrans ultrawide. |
-| **PayForPeds** | Ressource de streaming et de centralisation de personnages personnalisés. |
-| **PayForInventory** | Projet d'inventaire personnalisé pour FiveM. |
-
-### Applications et infrastructure
-
-| Projet | Description |
-| :--- | :--- |
-| **PayForControl** | Tableau de bord auto-hébergé de supervision Linux et d'administration Pterodactyl, avec un client pour iPad sous iOS 9. |
-| **Liberty Prime** | Bot Discord dédié à la gestion et au monitoring des services hébergés. |
-| **Sarah Lyons** | Projet de bot musical pour Discord. |
-| **Aegis Suite** | Projet interne de gestion et d'organisation des informations communautaires. |
-
-Certains projets sont en cours de développement ou réservés à l'usage interne de Black Dragons.
-
-[Consulter mes dépôts publics →](https://github.com/PayForHeaven?tab=repositories)
-
-## Technologies
-
-**Langages et développement**
-
-![Python](https://img.shields.io/badge/Python-171717?style=flat-square&logo=python&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-171717?style=flat-square&logo=lua&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-171717?style=flat-square&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-171717?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-171717?style=flat-square&logo=css&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-171717?style=flat-square&logo=database&logoColor=white)
-
-**Systèmes et infrastructure**
-
-![Linux](https://img.shields.io/badge/Linux-8B0000?style=flat-square&logo=linux&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-8B0000?style=flat-square&logo=ubuntu&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-8B0000?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-8B0000?style=flat-square&logo=nginx&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-8B0000?style=flat-square&logo=mariadb&logoColor=white)
-![Pterodactyl](https://img.shields.io/badge/Pterodactyl-8B0000?style=flat-square&logo=pterodactyl&logoColor=white)
-
-**Plateformes**
-
-![FiveM](https://img.shields.io/badge/FiveM-171717?style=flat-square&logo=fivem&logoColor=white)
-![Discord](https://img.shields.io/badge/Discord-171717?style=flat-square&logo=discord&logoColor=white)
-![Minecraft](https://img.shields.io/badge/Minecraft-171717?style=flat-square)
-![iOS](https://img.shields.io/badge/iOS%20Legacy-171717?style=flat-square&logo=apple&logoColor=white)
-![Git](https://img.shields.io/badge/Git-171717?style=flat-square&logo=git&logoColor=white)
-
-## Activité GitHub
+## 🐍 Contributions GitHub
 
 <div align="center">
 
-![Followers](https://img.shields.io/github/followers/PayForHeaven?style=for-the-badge&color=8B0000&labelColor=171717&logo=github)
-![Stars](https://img.shields.io/github/stars/PayForHeaven?style=for-the-badge&color=8B0000&labelColor=171717&logo=github)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PayForHeaven/PayForHeaven/snake-output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PayForHeaven/PayForHeaven/snake-output/github-snake.svg">
+  <img src="https://raw.githubusercontent.com/PayForHeaven/PayForHeaven/snake-output/github-snake.svg" alt="Snake animé parcourant mes contributions GitHub" width="100%">
+</picture>
 
-[Voir mon activité et mes contributions](https://github.com/PayForHeaven)
-
-</div>
-
----
-
-<div align="center">
-
-**BLACK DRAGONS — L'héritage de la première génération.**
-
-*Loyauté, puissance et fraternité dans l'ombre.*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8B0000&height=120&section=footer" width="100%"/>
 
 </div>
 
